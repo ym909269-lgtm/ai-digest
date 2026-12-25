@@ -2,497 +2,283 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AI 新模型·额度重置·航天 24h 精选搬运 · 2026-12-24</title>
+<title>AI 新模型·额度重置·航天 24h 日报 · 2026-12-25</title>
 <style>
-  :root {
-    --bg: #f5f4f0;
-    --card: #ffffff;
-    --ink: #1b1d21;
-    --sub: #555b66;
-    --muted: #8b919c;
-    --line: #e7e5df;
-    --x-bg: #111317;
-    --x-fg: #ffffff;
-    --xhs-bg: #ff2442;
-    --xhs-fg: #ffffff;
-    --comment-bg: #f8f7f4;
-    --accent: #2563eb;
-    --dash-bg: #eef4ff;
-    --dash-border: #cfe0ff;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #121316;
-      --card: #1b1d22;
-      --ink: #eceef2;
-      --sub: #b5bcc8;
-      --muted: #7f8794;
-      --line: #2a2d35;
-      --x-bg: #eef0f4;
-      --x-fg: #111317;
-      --comment-bg: #22252c;
-      --accent: #60a5fa;
-      --dash-bg: #1a2233;
-      --dash-border: #2c3b59;
-    }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-    line-height: 1.72;
-    -webkit-font-smoothing: antialiased;
-  }
-  .wrap { max-width: 780px; margin: 0 auto; padding: 18px 14px 56px; }
-  header { padding: 8px 4px 12px; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
-  h1 { margin: 0 0 6px; font-size: 21px; line-height: 1.3; }
-  .subtitle { font-size: 13px; color: var(--muted); }
-  .radar-box {
-    background: var(--dash-bg);
-    border: 1px solid var(--dash-border);
-    border-radius: 14px;
-    padding: 14px 16px;
-    margin-bottom: 14px;
-    font-size: 13.8px;
-  }
-  .radar-title { font-weight: 700; font-size: 14.5px; margin-bottom: 8px; color: var(--ink); }
-  .radar-grid { display: grid; gap: 6px; }
-  .radar-row { color: var(--sub); line-height: 1.55; }
-  .radar-row strong { color: var(--ink); }
-  .tabs {
-    position: sticky; top: 0; z-index: 20;
-    display: flex; gap: 8px; padding: 10px 0 12px;
-    background: var(--bg); overflow-x: auto; -webkit-overflow-scrolling: touch;
-  }
-  .tab {
-    border: 1px solid var(--line); background: var(--card); color: var(--sub);
-    padding: 7px 13px; border-radius: 999px; font-size: 13px; font-weight: 500;
-    cursor: pointer; white-space: nowrap;
-  }
-  .tab.active { background: var(--ink); color: var(--card); border-color: var(--ink); }
-  .card {
-    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
-    padding: 18px 18px 14px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.03);
-  }
-  .card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
-  .author-row { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; font-size: 13px; }
-  .badge { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 11.5px; font-weight: 600; }
-  .badge-x { background: var(--x-bg); color: var(--x-fg); }
-  .badge-xhs { background: var(--xhs-bg); color: var(--xhs-fg); }
-  .author { font-weight: 600; color: var(--ink); }
-  .meta-dot, .meta-time { color: var(--muted); }
-  .orig-link { font-size: 12.5px; color: var(--accent); text-decoration: none; white-space: nowrap; }
-  .card-title { margin: 0 0 10px; font-size: 17px; line-height: 1.42; }
-  .card-body p { margin: 0 0 10px; font-size: 15px; color: var(--ink); word-break: break-word; }
-  .card-body p:last-child { margin-bottom: 0; }
-  .gallery { margin-top: 14px; display: grid; gap: 8px; }
-  .gallery.single { grid-template-columns: 1fr; }
-  .gallery.grid { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
-  .post-img {
-    width: 100%; height: auto; max-height: 440px; object-fit: cover;
-    border-radius: 10px; border: 1px solid var(--line); cursor: zoom-in; display: block;
-  }
-  .orig-box { margin-top: 12px; background: var(--comment-bg); border-radius: 10px; padding: 9px 12px; font-size: 13.5px; color: var(--sub); }
-  .orig-box summary { cursor: pointer; font-weight: 500; color: var(--muted); user-select: none; }
-  .orig-text { margin-top: 8px; }
-  .orig-text p { margin: 0 0 6px; font-size: 13.5px; line-height: 1.6; }
-  .comments-box, .merged-box { margin-top: 12px; background: var(--comment-bg); border-radius: 12px; padding: 11px 14px; }
-  .comments-title, .merged-title { font-size: 12.5px; font-weight: 600; color: var(--muted); margin-bottom: 7px; }
-  .comment-row { font-size: 14px; line-height: 1.6; padding: 5px 0; border-top: 1px solid var(--line); }
-  .comment-row:first-of-type { border-top: none; padding-top: 0; }
-  .comment-user { font-weight: 600; color: var(--ink); }
-  .comment-text { color: var(--sub); }
-  .merged-item { display: block; font-size: 13.5px; color: var(--accent); text-decoration: none; padding: 3px 0; }
-  .card-foot { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); display: flex; gap: 16px; font-size: 12.5px; color: var(--muted); flex-wrap: wrap; }
-  .lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.9); display: none; align-items: center; justify-content: center; z-index: 100; padding: 16px; cursor: zoom-out; }
-  .lightbox.open { display: flex; }
-  .lightbox img { max-width: 96vw; max-height: 92vh; border-radius: 8px; }
-  footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
+  :root { --bg:#f5f4f0; --card:#fff; --ink:#1b1d21; --sub:#555b66; --muted:#8b919c; --line:#e7e5df; --x-bg:#111317; --x-fg:#fff; --xhs-bg:#ff2442; --xhs-fg:#fff; --comment-bg:#f8f7f4; --accent:#2563eb; --dash-bg:#eef4ff; --dash-border:#cfe0ff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#121316; --card:#1b1d22; --ink:#eceef2; --sub:#b5bcc8; --muted:#7f8794; --line:#2a2d35; --x-bg:#eef0f4; --x-fg:#111317; --comment-bg:#22252c; --accent:#60a5fa; --dash-bg:#1a2233; --dash-border:#2c3b59; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; line-height:1.72; }
+  .wrap { max-width:780px; margin:0 auto; padding:18px 14px 56px; }
+  header { padding:8px 4px 12px; border-bottom:1px solid var(--line); margin-bottom:14px; }
+  h1 { margin:0 0 6px; font-size:21px; line-height:1.3; }
+  .subtitle { font-size:13px; color:var(--muted); }
+  .radar-box { background:var(--dash-bg); border:1px solid var(--dash-border); border-radius:14px; padding:14px 16px; margin-bottom:14px; font-size:13.8px; }
+  .radar-title { font-weight:700; font-size:14.5px; margin-bottom:8px; }
+  .radar-grid { display:grid; gap:6px; }
+  .radar-row { color:var(--sub); line-height:1.55; }
+  .radar-row strong { color:var(--ink); }
+  .tabs { position:sticky; top:0; z-index:20; display:flex; gap:8px; padding:10px 0 12px; background:var(--bg); overflow-x:auto; }
+  .tab { border:1px solid var(--line); background:var(--card); color:var(--sub); padding:7px 13px; border-radius:999px; font-size:13px; font-weight:500; cursor:pointer; white-space:nowrap; }
+  .tab.active { background:var(--ink); color:var(--card); border-color:var(--ink); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 18px 14px; margin-bottom:16px; }
+  .card-head { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px; flex-wrap:wrap; }
+  .author-row { display:flex; align-items:center; gap:7px; flex-wrap:wrap; font-size:13px; }
+  .badge { display:inline-block; padding:2px 8px; border-radius:6px; font-size:11.5px; font-weight:600; }
+  .badge-x { background:var(--x-bg); color:var(--x-fg); }
+  .badge-xhs { background:var(--xhs-bg); color:var(--xhs-fg); }
+  .author { font-weight:600; }
+  .meta-dot,.meta-time { color:var(--muted); }
+  .orig-link { font-size:12.5px; color:var(--accent); text-decoration:none; white-space:nowrap; }
+  .card-title { margin:0 0 10px; font-size:17px; line-height:1.42; }
+  .card-body p { margin:0 0 10px; font-size:15px; word-break:break-word; }
+  .card-body p:last-child { margin-bottom:0; }
+  .gallery { margin-top:14px; display:grid; gap:8px; }
+  .gallery.single { grid-template-columns:1fr; }
+  .gallery.grid { grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); }
+  .post-img { width:100%; height:auto; max-height:440px; object-fit:cover; border-radius:10px; border:1px solid var(--line); cursor:zoom-in; display:block; }
+  .orig-box { margin-top:12px; background:var(--comment-bg); border-radius:10px; padding:9px 12px; font-size:13.5px; color:var(--sub); }
+  .orig-box summary { cursor:pointer; font-weight:500; color:var(--muted); }
+  .orig-text { margin-top:8px; }
+  .comments-box,.merged-box { margin-top:12px; background:var(--comment-bg); border-radius:12px; padding:11px 14px; }
+  .comments-title,.merged-title { font-size:12.5px; font-weight:600; color:var(--muted); margin-bottom:7px; }
+  .comment-row { font-size:14px; line-height:1.6; padding:5px 0; border-top:1px solid var(--line); }
+  .comment-row:first-of-type { border-top:none; padding-top:0; }
+  .comment-user { font-weight:600; color:var(--ink); }
+  .comment-text { color:var(--sub); }
+  .merged-item { display:block; font-size:13.5px; color:var(--accent); text-decoration:none; padding:3px 0; }
+  .card-foot { margin-top:12px; padding-top:10px; border-top:1px solid var(--line); display:flex; gap:16px; font-size:12.5px; color:var(--muted); flex-wrap:wrap; }
+  .lightbox { position:fixed; inset:0; background:rgba(0,0,0,0.9); display:none; align-items:center; justify-content:center; z-index:100; padding:16px; cursor:zoom-out; }
+  .lightbox.open { display:flex; }
+  .lightbox img { max-width:96vw; max-height:92vh; border-radius:8px; }
+  footer { text-align:center; font-size:12px; color:var(--muted); margin-top:24px; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1>AI 新模型 · 额度重置 · 航天 24h 精选搬运</h1>
-    <div class="subtitle">2026-12-24 09:10 去重合并版 · 33 篇原始热帖自动去重合并为 18 组主题卡片（保留原文、原图、热评与全部原链）</div>
+    <h1>AI 新模型 · 额度重置 · 航天 24h 日报</h1>
+    <div class="subtitle">2026-12-25 08:12 自动更新 · 14 篇 24h 热帖自动去重合并为 11 组专题卡 · X 本次无可用帖子</div>
   </header>
-
   <section class="radar-box">
-    <div class="radar-title">实时额度重置与新模型雷达（截至 2026-12-24 09:07 核验）</div>
+    <div class="radar-title">额度重置与新模型雷达（2026-12-25 08:12 查询，历史记录单列）</div>
     <div class="radar-grid">
-      <div class="radar-row"><strong>GPT / Codex 额度重置：</strong>上次官方全员重置为 12-20 06:21（@thsottiaux "Back to 100%"），距今 4.1 天（历史均值 6 天）。当前雷达显示暂无官宣新重置，社区正紧盯圣诞节是否发放重置券或翻倍。</div>
-      <div class="radar-row"><strong>Gemini / Antigravity 额度重置：</strong>上次官方全员重置为 12-06 06:05（@_mohansolo 庆祝周活破 500 万，此前 11-26 感恩节亦重置）。当前暂无官宣新重置，小红书热议圣诞彩蛋与配额变动。</div>
-      <div class="radar-row"><strong>Claude 额度：</strong>12-21 官方确认 2x 额度自动生效中；当前中文降智争议持续发酵。</div>
-      <div class="radar-row"><strong>新模型状态：</strong>GPT-Ada（Voyager 定向邀请）｜Claude Opus/Sonnet 5.6（已发布）｜Gemini Neon 2（Vertex AI 曝光 gemini-4-neon-2-qcd 字段，未官宣）｜DeepSeek V5（未发布，热议中）。</div>
+      <div class="radar-row"><strong>GPT / Codex：</strong>最近重置记录：12-20 06:21（@thsottiaux），距今 5.1 天（均值 6 天），未查到新预告。</div>
+      <div class="radar-row"><strong>Gemini / Antigravity：</strong>最近记录：12-25 06:51（@_mohansolo）：Santa is in town with gifts, resetting Gemini quota on Antig</div>
+      <div class="radar-row"><strong>Claude：</strong>最近记录：12-21 20:00（@AnthropicAI）：The 2x applies by itself.</div>
+      <div class="radar-row"><strong>Retro AI Tracker 重置记录：</strong>Codex CLI 19 Dec 2026，Claude Code 4 Sept 2026</div>
     </div>
   </section>
-
   <nav class="tabs">
-    <button class="tab active" onclick="filterCards('all', this)">全部 (18)</button>
+    <button class="tab active" onclick="filterCards('all', this)">全部 (11)</button>
     <button class="tab" onclick="filterCards('quota', this)">额度重置 &amp; 新模型</button>
     <button class="tab" onclick="filterCards('featured', this)">马斯克 / SpaceX / Altman</button>
     <button class="tab" onclick="filterCards('x', this)">X 平台</button>
     <button class="tab" onclick="filterCards('xhs', this)">小红书</button>
   </nav>
-
   <main id="feed">
-    
-    <article class="card" data-cats="all quota xhs">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-xhs">额度重置 · 小红书合并</span>
-          <span class="author">GPT和Codex的小灵通</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">编辑于 昨天 19:25 广东</span>
-        </div>
-        <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2ba6e6000000001b029705" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">Codex重-.置预判‼️Tibo将发圣诞节礼物</h2>
-      <div class="card-body"><p>根据Tibo的重.-置习惯，而且圣诞节接近周末，还有一张26号的重-.置卡，圣诞节🎄将有一次重-.置‼️</p><p>Tibo估计会在平安夜宣布重-.置作为圣诞节礼物🎁他那边的平安夜按PST换算成北京时间，估计是25号；所以，我们在‼️12月25日早上起床后就能看到Tibo的圣诞节礼物（预告重-.置）</p><p>这次有可能送重-.置卡，因为26号卡用掉后，用户手里没卡了，另外，作为圣诞节礼物，送卡更贴合礼物💝</p><p>温馨提示：有一张重-.置卡是26号到期的，这两天可以规划时间用掉了，不然到了周末会很忙</p><p>👉token规划参考：</p><p>1.这两天本身额度快见底的，可直接用掉26号的卡；</p><p>2.Plus用户最少磴掉一半额度，然后看25号tibo的预告是送硬重-.置还是重-.置卡；预告硬重置就迅速蹬剩余额度；</p><p>#codex重置 #tibo重置 #tibo圣诞节 #GPT圣诞节</p></div>
-      <div class="gallery grid"><img class="post-img" src="assets/2026-12-24-v2/q_codex_6b2ba6e6_1.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-24-v2/q_codex_6b2ba6e6_2.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"></div>
-      
-      <div class="comments-box"><div class="comments-title">热门评论（8 条）</div><div class="comment-row"><span class="comment-user">江山如画：</span><span class="comment-text">真假，别骗我用完了他不重置</span></div><div class="comment-row"><span class="comment-user">西郊有密林：</span><span class="comment-text">对啊，tibo根本就没说</span></div><div class="comment-row"><span class="comment-user">GPT和Codex的小灵通：</span><span class="comment-text">26号那张卡，这两天可以规划用掉了，不然到了周六会很忙</span></div><div class="comment-row"><span class="comment-user">kOIii：</span><span class="comment-text">还剩4%</span></div><div class="comment-row"><span class="comment-user">中土寻光：</span><span class="comment-text">我还有21% 三天后才能重置，那我要站起来蹬吗</span></div><div class="comment-row"><span class="comment-user">A0NECRN：</span><span class="comment-text">今天基本都没敢用</span></div><div class="comment-row"><span class="comment-user">暴龙哥🦖：</span><span class="comment-text">我本来就刚好25号用完重置</span></div><div class="comment-row"><span class="comment-user">Dawner：</span><span class="comment-text">@点点 帮我也蹲一下</span></div></div>
-      <div class="merged-box"><div class="merged-title">已自动合并的同主题相关原帖（2 条）</div><a class="merged-item" href="https://www.xiaohongshu.com/explore/6b2b4034000000000b039601" target="_blank" rel="noopener">· 喵喵测 agent｜Codex圣诞额度翻倍？先核实（赞 24） ↗</a><a class="merged-item" href="https://www.xiaohongshu.com/explore/6b2bd8e1000000001b029b23" target="_blank" rel="noopener">· 水原亦寒｜等待 Tibo 重置额度是 ai 时代的一种慢节奏（赞 23） ↗</a></div>
-      <div class="card-foot"><span>赞 117</span><span>配图 2 张</span><span>已合并同类帖 3 篇</span></div>
-    </article>
-    
-    <article class="card" data-cats="all quota xhs">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-xhs">额度重置 · Antigravity</span>
-          <span class="author">AI前线情报局</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">昨天 11:51 广东</span>
-        </div>
-        <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2b455b0000000014022fcb" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">Antigravity藏圣诞重置！实锤了</h2>
-      <div class="card-body"><p>谷歌准备的圣诞惊喜还没官宣，就被新发布的官方安装包提前拆穿了🎄实锤不仅藏着额度重置，还给输入框扣了顶圣诞帽！</p><p>实测核验谷歌刚推送的 Antigravity 桌面端 v2.43.0 官方包后，在底层语言包与前端代码里挖出了一整套节日彩蛋和未官宣新功能：</p><p>🔹 节日重置文案实锤落地：语言包已完整写入“A holiday reset, on us”（节日重置，算我们的）、“Your Gemini usage limits have been reset!”、“Holiday reset gift”等提示语，并预留了官方公告链接入口。</p><p>🔹 输入框圣诞帽交互拉满：前端直接内嵌了圣诞帽素材与动画组件，悬停帽子会轻微摇晃，点击滑出重置礼物卡片，点 Got it 还会从帽顶炸出 🎁🎄🎉❄️✨ 彩带特效，由设置里的“季节性点缀”开关控制。</p><p>🔹 两个避坑细节别误判：代码并未写死 12 月 25 日触发（日期窗为整个 12 月至 1 月 1 日），具体何时落闸由谷歌服务端远程开关控制；且文案仅明确写明重置 Gemini 用量配额，是否同步覆盖第三方模型需以正式官宣为准。</p><p>🔹 同包还藏着 3 个硬核新货：v2.43.0 底层还出现了原生跨对话记忆 /memory（提示会消耗配额）、内置音视频生成配置（Lyria 3.5、Gemini TTS、generate_video）以及本地设备桥接接口。</p><p>眼看圣诞临近，你手里还剩多少 Antigravity 额度准备这两天蹬完？</p><p>#年度AI玩家  #AI资讯  #Antigravity  #Gemini  #谷歌AI</p></div>
-      <div class="gallery grid"><img class="post-img" src="assets/2026-12-24-v2/q_agy_6b2b455b_1.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-24-v2/q_agy_6b2b455b_2.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"></div>
-      
-      <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">忆梦：</span><span class="comment-text">不是哥们，我26三个号自然重置</span></div><div class="comment-row"><span class="comment-user">蛐蛐：</span><span class="comment-text">为啥是26，正常不是27号吗，从上次重置算</span></div><div class="comment-row"><span class="comment-user">夏花：</span><span class="comment-text">别重置了，累都累死了</span></div><div class="comment-row"><span class="comment-user">过敏反应：</span><span class="comment-text">终于来了</span></div><div class="comment-row"><span class="comment-user">33：</span><span class="comment-text">没看到啊</span></div><div class="comment-row"><span class="comment-user">SONIC：</span><span class="comment-text">是banked reset吗？</span></div></div>
-      
-      <div class="card-foot"><span>赞 28</span><span>配图 2 张</span></div>
-    </article>
-    
-    <article class="card" data-cats="all featured x">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-x">X 合并专题 · 马斯克 &amp; SpaceX</span>
-          <span class="author">@elonmusk ＋ @SpaceX</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">12-23 ~ 12-24 00:53</span>
-        </div>
-        <a class="orig-link" href="https://x.com/elonmusk/status/2135465970013499459" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">星舰第 16 次试飞实现人类史上首次轨道级火箭完整双回收（已合并 5 篇）</h2>
-      <div class="card-body"><p>【马斯克原帖直译（28.8 万赞）】</p><p>今天标志着历史上首次完整回收整枚轨道级火箭！！</p><p>飞船与助推器状态均良好，并将再次飞行。可重复使用是让生命走向多行星化的根本突破，因为从实际角度看，用一次性火箭几乎不可能实现这一目标。</p><p>祝贺不可思议的 SpaceX 团队！史上最棒的火箭工程师们。✨ 迈向星辰（Ad Astra） ✨</p><p>【SpaceX 24 小时内同步现场图集】</p><p>已自动合并 @SpaceX 凌晨连续发布的 4 条星舰 43 号着陆捕获与超重型 23 号助推器回收现场帖，精选 4 张核心现场图。</p></div>
-      <div class="gallery grid"><img class="post-img" src="assets/2026-12-24-v2/sx_ship43_1.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-24-v2/sx_burn_1.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-24-v2/sx_b23_1.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-24-v2/sx_catch_1.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"></div>
-      <details class="orig-box"><summary>查看英文原文</summary><div class="orig-text"><p>Today marks the first time in history that an orbital rocket has been recovered in its entirety!!</p><p>Both ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets.</p><p>Congratulations to the incredible SpaceX team! Best rocket engineers ever.</p><p>✨ Ad Astra ✨</p></div></details>
-      
-      <div class="merged-box"><div class="merged-title">已自动合并的同主题相关原帖（4 条）</div><a class="merged-item" href="https://x.com/SpaceX/status/2135780179980992920" target="_blank" rel="noopener">· @SpaceX｜星舰 43 着陆点火与机械臂捕获（赞 23,593） ↗</a><a class="merged-item" href="https://x.com/SpaceX/status/2135780924340228108" target="_blank" rel="noopener">· @SpaceX｜捕获星舰 43 完成首次轨道系统全回收图集（赞 9,896） ↗</a><a class="merged-item" href="https://x.com/SpaceX/status/2135775985538830724" target="_blank" rel="noopener">· @SpaceX｜星舰第 16 飞捕获超重型助推器（赞 9,024） ↗</a><a class="merged-item" href="https://x.com/SpaceX/status/2135776521587409221" target="_blank" rel="noopener">· @SpaceX｜超重型 23 号助推器返回星基地捕获图集（赞 7,323） ↗</a></div>
-      <div class="card-foot"><span>马斯克赞 288,671</span><span>已合并 SpaceX 同题 5 篇</span></div>
-    </article>
-    
-    <article class="card" data-cats="all featured x">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-x">X · Sam Altman</span>
-          <span class="author">@sama</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">12-23（24h内）</span>
-        </div>
-        <a class="orig-link" href="https://x.com/sama" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">Sam Altman 发帖呼吁设立新的美国联邦 AI 监管机构</h2>
-      <div class="card-body"><p>【原帖直译摘录（经 TechCrunch / SiliconANGLE 核验，2026-12-23 发于 @sama）】</p><p>“这是 AI 的紧迫时刻。模型如今在某些重要方面已经比人类更聪明，这是一次质变，需要联邦政府的重视。需要明确的是，OpenAI 对安全的承诺并不取决于政府是否监管或如何监管……”</p><p>【原帖核心主张】</p><p>· 呼吁设立专门美国联邦机构，实行“双重使命”：防范前沿 AI 严重风险＋确保公众广泛享有 AI 红利。</p><p>· 仅监管研发最前沿系统的少数实验室，设立统一能力上限与强制安全评估（Safety Case），长期为 AI 相对人类的智能边界设定护栏。</p></div>
-      
-      <details class="orig-box"><summary>查看英文原文</summary><div class="orig-text"><p>This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI&#x27;s commitment to safety does not depend on whether or how governments regulate...</p></div></details>
-      
-      
-      <div class="card-foot"><span>经外媒核验原话</span></div>
-    </article>
-    
-    <article class="card" data-cats="all quota xhs">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-xhs">新模型 · GPT-Ada</span>
-          <span class="author">默子要早睡</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">编辑于 昨天 20:32 浙江</span>
-        </div>
-        <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b294e3a00000000150261da" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">人类大睡吧！GPT发布了Ada模型！！！</h2>
-      <div class="card-body"><p>默子本来都准备睡了，结果在群里看到 OpenAI 发新模型了 GPT-Ada</p><p>一个平平无奇的名字，就仿佛今天是平平无奇的一天</p><p>习惯性动作了，默子当即就去官网把最新的报告看了一遍</p><p>看完后… 怎么说呢</p><p>震惊瘫坐已经不够了，没地方可以瘫了</p><p>我们直接睡吧！ hhhhhh</p><p>几个重点：</p><p>1. 设计芯片：从零写一个 CPU 核心，估算吞吐是参考核心的 5 倍，6.3 Astra 才 2.1 倍，相比较6.3 Astra提升100%+</p><p>2. 电路板布线：Ada 62.6 分，6.3 Astra 33.1，Fable 5.2 只有 24.5</p><p>3. 写代码：一个工程师带着 70 来个 Ada，两天搓出一个 JS 引擎，37.5 万行，可以完美运行</p><p>更多的大家直接看图吧</p><p>机械臂弹钢琴，一开始 59 个音漏了 12 个，边弹边听人指点，不到 20 分钟，全对</p><p>德扑，OpenAI 有个研究员读博六年研究怎么打败人类玩家，Ada 一个周末就做到了，还更强</p><p>啧啧啧</p><p>虽然现在只有部分合作伙伴能用 hhhh（正好睡觉不是吗？）</p><p>睡着了，我们就可以开始做梦了</p><p>假如这个就是 GPT-7 呢？</p><p>而且这还只是已经放出来的</p><p>报告里有张预测榜，Ada 是 7.8%，旁边站着一个连名字都没有的「Internal Model」，14.5%</p><p>？？？</p><p>前段时间刷到 Elad Gil 那篇文章，说 2027 年 AI 会有 10 倍加速</p><p>默子很有预感，Ada 或许就是硅基世界吹响冲锋的最后号角啊！</p><p>不敢想象 一年后，2027 年年末 会是什么样子</p><p>那篇文章里有句话：</p><p>「99% 的人活在一两年前，1% 的人活在今天，0.0001% 的人活在未来」</p><p>默子取名叫默子要早睡，本来是督促自己要早睡的</p><p>五年前，默子预测到了今天吗？</p><p>默子不知道，但默子知道今天开始真的可以早睡了</p><p>晚安，大家</p><p>有什么模型，明天，明年，再说</p><p>#GPTAda #OpenAI #奥特曼 #大模型 #AI人工智能 #codex #vibecoding #gpt7</p></div>
-      <div class="gallery grid"><img class="post-img" src="assets/2026-12-24-v2/m_ada_6b294e3a_1.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-24-v2/m_ada_6b294e3a_2.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-24-v2/m_ada_6b294e3a_3.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"></div>
-      
-      <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">Analog Max：</span><span class="comment-text">是的，不如大睡</span></div><div class="comment-row"><span class="comment-user">差不多得了（北京话版）：</span><span class="comment-text">年初大家都在玩龙虾的时候，我没入坑，近期入坑发现没学龙虾挺好，越晚学越先进</span></div><div class="comment-row"><span class="comment-user">roro：</span><span class="comment-text">学得越慢 学得越快</span></div><div class="comment-row"><span class="comment-user">模拟：</span><span class="comment-text">月惊，周惊，日惊，时惊，刻惊，分惊，秒惊</span></div><div class="comment-row"><span class="comment-user">口哨小班长：</span><span class="comment-text">数学周报，数学日报，数学晨报，数学晚报</span></div><div class="comment-row"><span class="comment-user">乐游源：</span><span class="comment-text">astra都用得我震惊瘫坐了 这真的合理吗</span></div></div>
-      
-      <div class="card-foot"><span>赞 2.9万</span><span>配图 3 张</span></div>
-    </article>
-    
-    <article class="card" data-cats="all quota xhs">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-xhs">新模型 · Gemini Neon 2</span>
-          <span class="author">简雾</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">昨天 21:16 浙江</span>
-        </div>
-        <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2bc9b0000000001203cf8b" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">Gemini Neon 2即将上线</h2>
-      <div class="card-body"><p>Google Cloud配额已经可以看到Neon2了，让我们拭目以待吧</p><p>#gemini #neon #ai</p></div>
-      <div class="gallery single"><img class="post-img" src="assets/2026-12-24-v2/m_neon2_6b2bc9b0_1.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"></div>
-      
-      <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">掘金安东尼：</span><span class="comment-text">配额里先冒出来，这波预热够低调的</span></div><div class="comment-row"><span class="comment-user">小红薯6606C51F：</span><span class="comment-text">AI评论滚蛋</span></div><div class="comment-row"><span class="comment-user">momo（：</span><span class="comment-text">哈基米 我爱你 人人都爱哈基米</span></div><div class="comment-row"><span class="comment-user">简雾：</span><span class="comment-text">可不是嘛，说话又好听</span></div><div class="comment-row"><span class="comment-user">樱花落：</span><span class="comment-text">好乱的命名……</span></div><div class="comment-row"><span class="comment-user">简雾：</span><span class="comment-text">也是没招了</span></div></div>
-      
-      <div class="card-foot"><span>赞 76</span><span>配图 1 张</span></div>
-    </article>
-    
-    <article class="card" data-cats="all quota xhs">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-xhs">新模型 · DeepSeek V5</span>
-          <span class="author">AI探索G皮皮</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">昨天 16:48 广东</span>
-        </div>
-        <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2b8acb000000000902eef5" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">DeepSeek V5 会是下一个 R1 时刻吗？</h2>
-      <div class="card-body"><p>​网传 DeepSeek V5 已经进入最后一轮后训练阶段，最快 2027 年 Q1 就会发布！</p><p>​大家都在猜：它能不能再复刻一次当年 R1 带来的震撼？</p><p>其实核心就看这三个指标能不能同时跑通：</p><p>​性能贴脸： 正面硬刚海外最顶级的闭源旗舰，不留死角</p><p>​价格屠夫： API 定价继续干到海外的十分之一，卷死同行</p><p>​算力破局： 直接用国产卡把大基座稳稳训出来</p><p>​目前官方还没盖章确认，先蹲一个后续。但凡这三条里成了两条，明年开年的 AI 行业又要重新洗牌了……#DeepSeek#AI#AI新手村 #2027 #G皮皮</p></div>
-      <div class="gallery single"><img class="post-img" src="assets/2026-12-24-v2/m_ds5_6b2b8acb_1.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"></div>
-      
-      <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">迷失花海：</span><span class="comment-text">为什么 OpenAI 十几天就发一个新模型</span></div><div class="comment-row"><span class="comment-user">桃源忆故人：</span><span class="comment-text">力大砖飞</span></div><div class="comment-row"><span class="comment-user">小红薯664617EE：</span><span class="comment-text">deepseek现在一点都不便宜了，价格远超gpt</span></div><div class="comment-row"><span class="comment-user">momo：</span><span class="comment-text">依旧拿订阅价格比API</span></div><div class="comment-row"><span class="comment-user">金金金：</span><span class="comment-text">Q1是27年1月1号？还是27年3月31？</span></div><div class="comment-row"><span class="comment-user">Monika的卷毛球：</span><span class="comment-text">那肯定是春节前一天</span></div></div>
-      
-      <div class="card-foot"><span>赞 58</span><span>配图 1 张</span></div>
-    </article>
-    
-    <article class="card" data-cats="all quota x">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-x">X · Google DeepMind</span>
-          <span class="author">@GoogleDeepMind</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">12-23 23:08</span>
-        </div>
-        <a class="orig-link" href="https://x.com/GoogleDeepMind/status/2135754506176516497" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">Gemini Helium ＋ Neon 联动 Antigravity 打造 3D 篮球分析看板</h2>
-      <div class="card-body"><p>Gemini Helium 分析了篮球比赛录像，记录了投篮、时间戳与各项数据。</p><p>Gemini Neon 在 Google @Antigravity 中构建了交互式数据看板，可按球员筛选并在 3D 球场上可视化整场比赛。</p></div>
-      <div class="gallery single"><img class="post-img" src="assets/2026-12-24-v2/x_dm.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"></div>
-      <details class="orig-box"><summary>查看英文原文</summary><div class="orig-text"><p>Gemini Helium analyzed basketball footage to log shots, timestamps, and stats.</p><p>Gemini Neon built the interactive dashboard in Google @Antigravity to filter by player and visualize the game on a 3D court. https://t.co/1fWZskpCS1</p></div></details>
-      
-      
-      <div class="card-foot"><span>赞 1,207</span><span>转发 76</span></div>
-    </article>
-    
-    <article class="card" data-cats="all quota x">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-x">X · OpenAI Developers</span>
-          <span class="author">@OpenAIDevs</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">12-24 03:46</span>
-        </div>
-        <a class="orig-link" href="https://x.com/OpenAIDevs/status/2135824420178682339" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">Agents API 测试版上线三个预置工程智能体</h2>
-      <div class="card-body"><p>我们的工程师构建了内部智能体来审查 Pull Request 并追踪不稳定测试。</p><p>我们正把他们的经验带入 Agents API 测试版，提供三个可自定义的预置智能体，分别用于 CI 故障诊断、代码审查与安全审查。</p></div>
-      <div class="gallery single"><img class="post-img" src="assets/2026-12-24-v2/x_oai.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"></div>
-      <details class="orig-box"><summary>查看英文原文</summary><div class="orig-text"><p>Our engineers built internal agents to review pull requests and track down flaky tests.</p><p>We’re bringing what they learned to the Agents API beta with three prebuilt agents you can customize for CI diagnosis, code review, and security review.</p><p>Here’s how we use agents at OpenAI: https://t.co/MwF4nNCF7o</p></div></details>
-      
-      
-      <div class="card-foot"><span>赞 764</span><span>转发 44</span></div>
-    </article>
-    
-    <article class="card" data-cats="all x">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-x">X · Anthropic</span>
-          <span class="author">@AnthropicAI</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">12-24 05:17</span>
-        </div>
-        <a class="orig-link" href="https://x.com/AnthropicAI/status/2135847190467641383" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">与数学家 David Jordan 合作在 Lean 中形式化量子拓扑</h2>
-      <div class="card-body"><p>数学家 David Jordan 一直与我们合作，在 Lean 中将其研究领域——量子拓扑（此前在 Lean 中几乎完全空白）形式化。在这篇文章中，他介绍了构建这一高质量形式化数学库的方法。</p></div>
-      
-      <details class="orig-box"><summary>查看英文原文</summary><div class="orig-text"><p>Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).</p><p>In this post, he describes the methods that produced this library of high-quality formal mathematics.</p><p>https://t.co/POe7de2Eqf</p></div></details>
-      
-      
-      <div class="card-foot"><span>赞 1,595</span><span>转发 168</span></div>
-    </article>
-    
-    <article class="card" data-cats="all featured x">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-x">X 合并 · SpaceX 其余动态</span>
-          <span class="author">@SpaceX</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">12-24 00:00 ~ 06:57</span>
-        </div>
-        <a class="orig-link" href="https://x.com/SpaceX/status/2135767403476734381" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">SpaceX 发布乌克兰星链/星盾澄清声明 ＋ 猎鹰 9 号发射 27 颗星链</h2>
-      <div class="card-body"><p>1. 乌克兰声明（赞 12,941）：有必要澄清 SpaceX 对乌克兰的参与和支持，并直接回应关于乌克兰境内 Starlink 与 Starshield 的不实信息。首先，全世界没有任何一家企业在支持乌克兰方面做得比 SpaceX 更多。</p><p>2. 猎鹰 9 号发射（赞 5,157）：从加利福尼亚成功发射 27 颗 Starlink 卫星入轨。</p></div>
-      
-      <details class="orig-box"><summary>查看英文原文</summary><div class="orig-text"><p>It’s important to clarify SpaceX’s involvement and support for Ukraine, and to directly address misinformation about Starlink and Starshield in Ukraine.</p><p>To begin, no corporation in the world has done more to support Ukraine than SpaceX → https://t.co/BynhkFAQo9</p><p>---</p><p>Watch Falcon 9 launch 27 @Starlink satellites to orbit from California https://t.co/zE0QHc7vRO</p></div></details>
-      
-      <div class="merged-box"><div class="merged-title">已自动合并的同主题相关原帖（1 条）</div><a class="merged-item" href="https://x.com/SpaceX/status/2135872561263280290" target="_blank" rel="noopener">· @SpaceX 猎鹰 9 号发射原帖 ↗</a></div>
-      <div class="card-foot"><span>已合并 SpaceX 2 篇</span></div>
-    </article>
-    
-    <article class="card" data-cats="all x">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-x">X 合并 · 开发与智能体评测</span>
-          <span class="author">@scale_AI ＋ @github</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">12-23 ~ 12-24</span>
-        </div>
-        <a class="orig-link" href="https://x.com/scale_AI/status/2135845279043887439" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">Scale AI 推出真实企业智能体基准 ＋ GitHub 发布 Git 2.98 与 gh secure</h2>
-      <div class="card-body"><p>1. @scale_AI：真实世界 ＞ 合成环境。AI 智能体已经在大多数公司承担真实工作，但今天的评测基准仍在虚假世界里测试它们。Enterprise Atlas: Agentic Co. 正在改变这一点。</p><p>2. @github（Git 2.98，赞 1,190）：加速向大仓库推送，优化 alternates 共享对象仓库性能，为 Git 3.0 铺路。</p><p>3. @github（gh secure）：一条命令两分钟开启分支保护、密钥扫描、Dependabot 与 CodeQL 等五项仓库安全设置。</p></div>
-      
-      <details class="orig-box"><summary>查看英文原文</summary><div class="orig-text"><p>Real world &amp;gt; synthetic</p><p>AI agents are doing real work in most companies, but today’s benchmarks are still testing them in fake worlds. Enterprise Atlas: Agentic Co. changes that.</p><p>---</p><p>Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.</p><p>Learn more ⬇️</p><p>https://t.co/ekhqQRKhH9</p><p>---</p><p>Protect your repo in two minutes. ⚡️</p><p>gh secure enables five repository security settings with just one command, including branch protection, secret scanning, Dependabot, and CodeQL. 🔒</p><p>Try out the free GitHub CLI extension from the GitHub Security Lab. 👇</p><p>https://t.co/53n17IFvqK</p></div></details>
-      
-      <div class="merged-box"><div class="merged-title">已自动合并的同主题相关原帖（2 条）</div><a class="merged-item" href="https://x.com/github/status/2135563551267815872" target="_blank" rel="noopener">· @github Git 2.98 原帖 ↗</a><a class="merged-item" href="https://x.com/github/status/2135891963798765935" target="_blank" rel="noopener">· @github gh secure 原帖 ↗</a></div>
-      <div class="card-foot"><span>已合并 3 篇开发与评测动态</span></div>
-    </article>
-    
-    <article class="card" data-cats="all xhs">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-xhs">小红书合并 · Claude 争议</span>
-          <span class="author">AI圈头条</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">昨天 15:28 河南</span>
-        </div>
-        <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2b781f0000000028022814" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">Claude一听中文就降智？实测结果太离谱</h2>
-      <div class="card-body"><p>现在用AI最荒诞的一件事，是你得花钱订阅好几个AI，才能确认自己花钱买的那个AI有没有被偷偷降智。</p><p>这两天，Claude又被推上了风口浪尖。</p><p>起因是一道小学奥数风格的摸糖果题。</p><p>博主Vincent拿了两个账号，关闭联网和所有工具，把同一道逻辑题分别用中英文发给Claude Opus 5.5。</p><p>英文问了4次，4次全对。</p><p>中文问了4次，4次全错。</p><p>更搞笑的是，题目里明明写着可以通过手感区分糖果形状，Claude一看到中文，就像选择性失明了一样，每次都算出29颗。</p><p>换成英文，23秒，21颗，回答正确。</p><p>而海外用户最近也在怀疑，自己是不是买到了假的Claude。</p><p>一位每月花200美元的用户吐槽，上个月给Claude十几张照片，50分钟就能在Blender里搭出一整套公寓。</p><p>现在给它精确的施工图纸，光做一盏灯就花了25分钟，还把方灯做成了圆灯。</p><p>他觉得自己买到了一个披着Opus皮的Haiku。</p><p>随后，开发者AddyFlux翻了Claude Code的代码，发现Opus 5.5几个思考档位对应的effort数值都被下调了。</p><p>Medium档从10变成4，High档从15变成8。</p><p>至于这些参数变化究竟对应多少实际算力，以及和中文答题表现有没有直接关系，目前还没有定论。</p><p>但这让我想到一个AI订阅时代特别尴尬的问题。</p><p>以前买电脑，花钱买了32G内存，哪天突然变成16G，打开任务管理器就能发现。</p><p>现在每个月花上千块钱订阅一个AI，今天响应慢了，回答变短了，昨天还能解决的问题今天突然不会了。</p><p>你甚至很难证明它真的变笨了。</p><p>客服可以说是模型输出存在随机性，也可能是上下文太长，还有可能是你的提示词没写好。</p><p>于是，第一批付费AI用户已经开始自备考卷了。</p><p>每天上班先不着急干活，掏出一道摸糖果的题，给自己月薪上千的AI做个智力晨检。</p><p>#Claude #ClaudeCode #Anthropic #AI降智 #ChatGPT #人工智能 #大模型 #AI会员 #AI测评 #科技圈</p></div>
-      <div class="gallery grid"><img class="post-img" src="assets/2026-12-24-v2/m_claude_6b2b781f_1.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-24-v2/m_claude_6b2b781f_2.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-24-v2/m_claude_6b2b781f_3.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"></div>
-      
-      <div class="comments-box"><div class="comments-title">热门评论（8 条）</div><div class="comment-row"><span class="comment-user">小黑：</span><span class="comment-text">chatgpt现在大概率也会你用中文，悄悄给你路由降智，在记录里一看都是调的luna</span></div><div class="comment-row"><span class="comment-user">小红薯628F8BED：</span><span class="comment-text">并没有</span></div><div class="comment-row"><span class="comment-user">黎路遥：</span><span class="comment-text">所以我都是让哈基米跟Claude去说英语，我说中文</span></div><div class="comment-row"><span class="comment-user">momo：</span><span class="comment-text">哈吉米是什么</span></div><div class="comment-row"><span class="comment-user">owow：</span><span class="comment-text">codex的中文表达也不好</span></div><div class="comment-row"><span class="comment-user">owow：</span><span class="comment-text">回复 小红薯3CD21344 : 确实</span></div><div class="comment-row"><span class="comment-user">momo：</span><span class="comment-text">以后必须开源模型了，闭源模型突然投毒或者拒答对已经产生依赖的客户是致命的，所以从一开始就得走去开源路线</span></div><div class="comment-row"><span class="comment-user">帝老师开始了：</span><span class="comment-text">开源也不知道权重是很复杂的东西 理论上根本不知道某些参数是否会导致什么</span></div></div>
-      <div class="merged-box"><div class="merged-title">已自动合并的同主题相关原帖（3 条）</div><a class="merged-item" href="https://www.xiaohongshu.com/explore/6b2b3a7d000000001100c6df" target="_blank" rel="noopener">· EricWoo｜微博CEO爆Claude针对中文降智（赞 176） ↗</a><a class="merged-item" href="https://www.xiaohongshu.com/explore/6b2b159d000000001203efd6" target="_blank" rel="noopener">· 情绪稳定的天才博士生｜claude现状（赞 803） ↗</a><a class="merged-item" href="https://www.xiaohongshu.com/explore/6b2b62b900000000150251b3" target="_blank" rel="noopener">· 零点波｜为什么最近这么多人开始讨厌Claude了？（赞 128） ↗</a></div>
-      <div class="card-foot"><span>赞 390</span><span>配图 3 张</span><span>已合并同类帖 4 篇</span></div>
-    </article>
-    
-    <article class="card" data-cats="all xhs">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-xhs">小红书热议 · OpenAI</span>
-          <span class="author">动察Beating</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">昨天 15:12 美国</span>
-        </div>
-        <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2b7458000000000401a191" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">OpenAI被曝请「巫师、灵媒」指导商业决策</h2>
-      <div class="card-body"><p>《Business Insider》刚刚发布的一篇深度报道，揭露了在AI竞争白热化的硅谷，越来越多科技公司团队和高管开始花钱雇佣「巫师、占星师和灵媒」，协助做商业决策和团队管理。</p><p>据市场研究机构IBISWorld统计，美国通灵与占星服务已长成规模达23亿美元的产业。前华尔街从业者HeyJune Jeon就是一名全职玄学顾问，融合占星、风水、塔罗和命理，服务Meta和Salesforce客户，收费每季度五位数美元起步。</p><p>这其中最离谱的案例可能发生在OpenAI。今年秋天，OpenAI一支26人的创意团队请来旧金山占星师Amy Angelo，专门在2027年规划会议上抽出约20分钟，对照全员的太阳星座做分析。</p><p>结果发现，「26人里有5个天蝎座，却没有一个代表科技与未来主义的水瓶座」，整个团队的“太阳特征”落在情绪化的巨蟹座。占星师据此判断团队“玩得不够开心”，建议他们在办公室点蜡烛，或者围着篝火开团建来补充“火象能量”。</p><p>一名参会的OpenAI匿名员工事后吐槽：“My ability to understand cause and effect in business has never been lower.”（我对商业因果关系的理解能力从未像现在这么低。）</p><p>当记者发短信向CEO Sam Altman求证时，他直接回复：“is this fake news? is there actually an AI company inviting in astrologers?”（这是假新闻吗？真有 AI 公司请占星师？）</p><p>#ai #科技 #大模型 #AI人工智能 #openai #商业</p></div>
-      <div class="gallery grid"><img class="post-img" src="assets/2026-12-24-v2/xhs_s_6b2b7458_1.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-24-v2/xhs_s_6b2b7458_2.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-24-v2/xhs_s_6b2b7458_3.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"></div>
-      
-      <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">硬核修仙研究所：</span><span class="comment-text">是不是因为他们训出来的内部顶尖模型发现一些这个世界底层的运作机理，让他们开始转向神学</span></div><div class="comment-row"><span class="comment-user">碎碎念cc：</span><span class="comment-text">这其实不是神学 是神秘学</span></div><div class="comment-row"><span class="comment-user">momo：</span><span class="comment-text">大家发没发现一个问题？发明ai的人，根本不信ai算命，而是找活生生的人来看未来的趋势</span></div><div class="comment-row"><span class="comment-user">momo：</span><span class="comment-text">Ai连最基础的排盘都是错的</span></div><div class="comment-row"><span class="comment-user">Seya：</span><span class="comment-text">科技人才的确很需要水瓶天王星能量啊，没毛病，虽然只看太阳星座有点太不专业，但看水星沟通风格和思维方式很ok啊。 23年冥王星进入水瓶时代会持续大概20年，对应着科技的深刻变革（AI诞生了），多元价值观文化，个体主义价值观的崛起。想想上一个20年是冥王进入摩羯，那时候全球崇尚的东西又是什么？全球都很追求摩羯式成功。 如果说占星八字都毫无依据，那星盘八字上的种种痕迹又如何解释呢。 但灵媒和占星学还是差异很大的……</span></div><div class="comment-row"><span class="comment-user">sfs little5：</span><span class="comment-text">摩羯式成功是哪种成功？</span></div></div>
-      
-      <div class="card-foot"><span>赞 3005</span><span>配图 3 张</span></div>
-    </article>
-    
-    <article class="card" data-cats="all quota xhs">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-xhs">小红书干货 · GPT 6.3</span>
-          <span class="author">飞行大王（AI版）</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">编辑于 昨天 16:46 浙江</span>
-        </div>
-        <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2a6065000000001201fc3a" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">6.3时代的省Token焚诀，亲测好用</h2>
-      <div class="card-body"><p>Chat和Work合并后，感觉Plus玩家的天空都灰了一半。前天重置的额度，我昨天就用完了。😭</p><p>最近在疯狂研究怎么省Token，发现有几个设置和使用技巧还真的蛮重要的，跟大家分享一下。</p><p>第一，一定要关闭自动提高推理能力。</p><p>现在Chat和Work共享额度，但Instant的文字对话依旧不消耗这部分额度（只能先用着了……</p><p>大家可以去设置里的General，把Higher Intelligence，也就是自动提高推理能力关掉。</p><p>平时唠唠嗑、写写文案、整理资料，用Instant完全够了，需要干活的时候再手动切换模型和推理等级。</p><p>第二，不要直接把PDF丢给高级模型。</p><p>这个我之前出过一篇爆文，依旧非常推荐大家去看，就在我主页。</p><p>PDF是给人看的，里面有大量排版、图片等信息，直接让高级模型识别和分析，很容易消耗大量Token。</p><p>大家可以先用MinerU把PDF转成Md，再喂给AI。</p><p>第三，一定要去研究一下Dot。</p><p>最近在疯狂跟Dot沟通，它有自己的云端电脑和独立额度。</p><p>虽然稍微笨了一点，但完全可以把一些比较笨、比较耗时间的活交给它，比如搜集资料、写文案，甚至尝试简单的代码开发和建模。</p><p>我还会直接把这周要完成的工作发给它，让它帮我整理项目进度、待办和交付时间，持续跟进。</p><p>第四，一定要学会局部修改。</p><p>玩Vibe Coding的朋友应该深有体会，有时候只是想改个颜色、改个按钮却把整个项目重新分析了一遍，心在滴血。</p><p>所以一定要明确告诉它：只读取本次任务相关的文件，只修改指定部分，不要重复分析整个项目。</p><p>以上就是我最近研究出来的几个省Token方法。</p><p>大家如果还有什么邪修技巧，非常欢迎跟我交流，我真的非常非常需要！😭</p><p>#AI工具 #AI效率工具 #AI使用技巧</p><p>#VibeCoding #Token #AI自动化 #AI工作流</p><p>#markdown #AI邪修howto #我这行的AI路</p></div>
-      <div class="gallery grid"><img class="post-img" src="assets/2026-12-24-v2/xhs_s_6b2a6065_1.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-24-v2/xhs_s_6b2a6065_2.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-24-v2/xhs_s_6b2a6065_3.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"></div>
-      
-      <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">飞行大王（AI版）：</span><span class="comment-text">15w人看过的减少AITok... 关于如何不消耗任何token把pdf转成md，图文教程在这里，后面还会出一条视频的</span></div><div class="comment-row"><span class="comment-user">飞行大王（AI版）：</span><span class="comment-text">欢迎大家关注，第二弹省token指南即将来袭，炸出了好多朋友的好招推荐，我马上整理第二波。</span></div><div class="comment-row"><span class="comment-user">Sibylline：</span><span class="comment-text">token用完了，直接就是瘫坐</span></div><div class="comment-row"><span class="comment-user">飞行大王（AI版）：</span><span class="comment-text">我打算换pro了</span></div><div class="comment-row"><span class="comment-user">顾涵：</span><span class="comment-text">dot也会消耗额度吧</span></div><div class="comment-row"><span class="comment-user">飞行大王（AI版）：</span><span class="comment-text">不消耗plus的5小时和每周共享额度，消耗它的独立额度</span></div></div>
-      
-      <div class="card-foot"><span>赞 1775</span><span>配图 3 张</span></div>
-    </article>
-    
-    <article class="card" data-cats="all xhs">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-xhs">小红书 · 数字生命卡兹克</span>
-          <span class="author">数字生命卡兹克</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">昨天 15:05 北京</span>
-        </div>
-        <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2b72a0000000000d0045fa" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">每天偷偷长一点脑子的小 Tips</h2>
-      <div class="card-body"><p>那就是！让 GPT 大人带你学习！</p><p>月初的时候，我分享过一个自己在用的学习 Prompt。</p><p>让 AI 每天主动给我讲一些我之前不知道，但踮踮脚又能够得着的知识。</p><p>不知不觉，我已经连着用了 20 来天了。</p><p>讲道理，真的特别好玩。。。</p><p>很多知识，如果不是 AI 主动跟我讲，我可能压根就不会想到要去了解它。</p><p>我们今天所热爱的很多东西，其实都源于过去一些很微不足道的偶然。</p><p>而有了 AI 以后，我们好像可以每天主动给自己创造一次这样的偶然。</p><p>这些天结合自己的使用体验，以及上次评论区里大家的一些反馈，我又把这个 Prompt 优化了一版。</p><p>分享给大家，看看明天早上，AI 会给你带来什么样的偶然。</p><p>#Prompt #提示词分享 #Prompt分享 #提示词 #AI搞学习howto #AI #AIChannel #AI新手村</p></div>
-      <div class="gallery single"><img class="post-img" src="assets/2026-12-24-v2/xhs_s_6b2b72a0_1.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"></div>
-      
-      <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">数字生命卡兹克：</span><span class="comment-text">请基于你对我的了解，结合维果茨基的「最近发展区」理论，每天为我写一篇拓展我认知边界的文章。主动探索那些我尚未掌握、但经过适当引导和独立思考就能理解的知识，动态调整学习难度，通过案例、反问和跨学科联想，引导我深入思考，真正理解和内化知识，不断拓展我的认知边界。请为文章中的关键知识和观点附上真实、可核实的参考来源及链接。并参考以往的学习记录，避免重复推荐已经分享过的内容。最后，提出三个具体、可回答且非开放性的问题，检验我是否真正理解了所学知识的核心原理。</span></div><div class="comment-row"><span class="comment-user">JackyTan_：</span><span class="comment-text">国模也能用吗</span></div><div class="comment-row"><span class="comment-user">苏州数学赵老师：</span><span class="comment-text">好奇这个提示词是ai写的吗</span></div><div class="comment-row"><span class="comment-user">麦克斯：</span><span class="comment-text">谢谢博主。你之前推过，我试了，前两天还挺不错，但发现到后面就很容易倦怠，吸收不了，原因是人的认知不可能每天被刷新的，这只复合自我期待，但不符合大脑运作和认知迭代。此外，我意识到AI时代我们更应该重视的是人本身的价值思考，重视我们的感受和身体，和人与人的关系，而不是不断用知识和新的认知来武装自己，因为比拼智力，知识和认知储备，只会带来的无穷的焦虑且看不到AI的尾灯</span></div><div class="comment-row"><span class="comment-user">Kevin凯文叔：</span><span class="comment-text">扛不住了，信息太爆炸了，脑子不够用了，时间不够用了，token 不够用了</span></div><div class="comment-row"><span class="comment-user">卡布警长：</span><span class="comment-text">请基于你对我的了解，结合维果茨基的「最近发展区」理论，每天为我写一篇拓展我认知边界的文章。主动探索那些我尚未掌握、但经过适当引导和独立思考就能理解的知识，动态调整学习难度，通过案例、反问和跨学科联想，引导我深入思考，真正理解和内化知识，不断拓展我的认知边界。请为文章中的关键知识和观点附上真实、可核实的参考来源及链接。并参考以往的学习记录，避免重复推荐已经分享过的内容。最后，提出三个具体、可回答且非开放性的问题，检验我是否真正理解了所学知识的核心原理。@点点</span></div></div>
-      
-      <div class="card-foot"><span>赞 605</span><span>配图 1 张</span></div>
-    </article>
-    
-    <article class="card" data-cats="all quota xhs">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-xhs">小红书 · Agent 趋势</span>
-          <span class="author">AI圈头条</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">昨天 11:34 河南</span>
-        </div>
-        <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2b414100000000140222d5" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">Claude Code之父发长文！软件奇点来了</h2>
-      <div class="card-body"><p>Claude Code团队已经放弃做长期产品规划了。</p><p>原因多少有点离谱，活干得太快了。</p><p>Claude Code负责人Boris Cherny刚发了一篇长文，回顾了自己刚组建团队时的经历。</p><p>当时他们会做一份为期半年的产品路线图。</p><p>第一份用了4到6个月干完，第二份用了2到3个月，再后来，一个月就干完了。</p><p>现在干脆不做长期路线图了。</p><p>Boris给这种现象起了个名字，叫「软件奇点」。</p><p>AI把一个想法做成软件的速度，已经开始超过人类想好下一个要做什么的速度。</p><p>他自己已经一年多没亲手写过一行代码了。甚至连Claude Code本身，都是Claude自己写出来的。</p><p>按照他的说法，在Anthropic内部，如今一名产品工程师的产出，相当于几年前10到100名工程师的产出总和。</p><p>不过，他也在文章里主动交代了一次翻车经历。</p><p>今年3月，他提交的一个改动，导致Claude足足「失忆」了两周。</p><p>所有自动化检测和人工代码审查都放过了这个Bug。事后把相关代码全部摆在Opus 4.6面前，它依然找不出问题。直到10周后发布的Opus 4.7才看出来。</p><p>所以我倒觉得，以后互联网大厂开需求评审会，可能会出现一个特别微妙的变化。</p><p>以前产品经理提了个需求，研发说这个要排两个月，大家还有两个月时间琢磨这事到底值不值得做。</p><p>以后可能上午提完需求，下午三个版本就摆在你面前了。</p><p>选哪个？怎么证明用户真的需要？万一做错了，怎么才能早点发现？</p><p>这些问题，过去都可以藏在漫长的开发周期里。</p><p>现在连「等研发排期」这个缓冲期都快没了。</p><p>#ClaudeCode #Claude #Anthropic #AI编程 #人工智能 #程序员 #产品经理 #互联网大厂 #软件工程 #科技观察</p></div>
-      <div class="gallery grid"><img class="post-img" src="assets/2026-12-24-v2/xhs_s_6b2b4141_1.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-24-v2/xhs_s_6b2b4141_2.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-24-v2/xhs_s_6b2b4141_3.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"></div>
-      
-      <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">鸟飞飞：</span><span class="comment-text">是的，现在一个架构上的设计都不用考虑太多，因为就算后来发现错了，ai几小时就给你改一版。。。确实颠覆流程</span></div><div class="comment-row"><span class="comment-user">超人日记：</span><span class="comment-text">线上服务哪有那么容易改</span></div><div class="comment-row"><span class="comment-user">Timme：</span><span class="comment-text">可是bug一点不见少</span></div><div class="comment-row"><span class="comment-user">Walden：</span><span class="comment-text">和你用的什么模型非常相关，贵的模型确实有道理</span></div><div class="comment-row"><span class="comment-user">Leo聊AI：</span><span class="comment-text">写得快了，想清楚做什么反而成了瓶颈，这个视角挺有意思</span></div><div class="comment-row"><span class="comment-user">XX：</span><span class="comment-text">@芈羊的豆腐账</span></div></div>
-      
-      <div class="card-foot"><span>赞 91</span><span>配图 3 张</span></div>
-    </article>
-    
-    <article class="card" data-cats="all quota xhs">
-      <div class="card-head">
-        <div class="author-row">
-          <span class="badge badge-xhs">小红书合并 · ChatGPT 新功能</span>
-          <span class="author">AI实操指南</span>
-          <span class="meta-dot">·</span>
-          <span class="meta-time">昨天 09:42 江苏</span>
-        </div>
-        <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2b272200000000130049a6" target="_blank" rel="noopener">原帖 ↗</a>
-      </div>
-      <h2 class="card-title">ChatGPT新玩法：Plus用户给Free和Go用户投广</h2>
-      <div class="card-body"><p>OpenAI这波商业化，属实让人没想到😂</p><p>有网友晒出 ChatGPT 广告投放入口。</p><p>Plus用户可以投放广告，Free和Go用户则是广告受众。</p><p>别人家的会员是免广告，OpenAI的会员还能给别人投广告🤣</p><p>最搞笑的是，已经有网友考虑投放抵制OpenAI的广告了。</p><p>这要是审核通过，节目效果直接拉满。</p><p>#ChatGPT #OpenAI #人工智能 #AI资讯 #ChatGPTPlus #科技热点 #此刻存档计划</p></div>
-      <div class="gallery grid"><img class="post-img" src="assets/2026-12-24-v2/m_gptp_6b2b2722_1.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-24-v2/m_gptp_6b2b2722_2.jpg" alt="配图" loading="lazy" onclick="openLightbox(this.src)"></div>
-      
-      <div class="comments-box"><div class="comments-title">热门评论（8 条）</div><div class="comment-row"><span class="comment-user">AI实操指南：</span><span class="comment-text">帮帮孩子吧如果艾斯利尔真的回家了……?...</span></div><div class="comment-row"><span class="comment-user">Fram：</span><span class="comment-text">plus：可以接受广告，看广告换额度成不？</span></div><div class="comment-row"><span class="comment-user">AI实操指南：</span><span class="comment-text">看30秒广告，复活一次Astra Ultra，直接梦回4399🤣</span></div><div class="comment-row"><span class="comment-user">薯条依赖番茄酱🥕：</span><span class="comment-text">go都充钱了还要看广告是吧[回招呼]</span></div><div class="comment-row"><span class="comment-user">人：</span><span class="comment-text">plus和go不得入内</span></div><div class="comment-row"><span class="comment-user">解答用紙：</span><span class="comment-text">加个看广告重置5小时限额</span></div><div class="comment-row"><span class="comment-user">momo：</span><span class="comment-text">哈哈哈哈 没人能逃过ai大人的猎杀</span></div><div class="comment-row"><span class="comment-user">purpleberry：</span><span class="comment-text">这不算猎杀吧 这个多好啊 把最无聊的dirty work简化了</span></div></div>
-      <div class="merged-box"><div class="merged-title">已自动合并的同主题相关原帖（1 条）</div><a class="merged-item" href="https://www.xiaohongshu.com/explore/6b2b1ebf00000000060249a8" target="_blank" rel="noopener">· 雨的 AI 笔记｜OpenAI重磅升级金融版ChatGPT（赞 251） ↗</a></div>
-      <div class="card-foot"><span>赞 408</span><span>配图 2 张</span><span>已合并同类帖 2 篇</span></div>
-    </article>
-    
-  </main>
-
-  <footer>
-    自动去重规则：同主题重复帖已合并为单张专题卡并在底部保留全部原链，避免刷屏。
-  </footer>
+        <article class="card" data-cats="all xhs quota">
+          <div class="card-head">
+            <div class="author-row">
+              <span class="badge badge-xhs">小红书合并（4 篇）</span>
+              <span class="author">GPT和Codex的小灵通</span>
+              <span class="meta-dot">·</span>
+              <span class="meta-time">昨天 10:27 广东</span>
+            </div>
+            <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2c8303000000001b02a58f" target="_blank" rel="noopener">原帖 ↗</a>
+          </div>
+          <h2 class="card-title">12.24上午‼️Tibo已经暗示Codex重-.置</h2>
+          <div class="card-body"><p>今天上午，Tibo已经暗示Codex要重.-置，进一步验证我昨天的预判：我昨天就预判codex这两天会重-.置，并预判最迟25号（北京时间）tibo会发布预告，提醒粉丝们提前噔掉一些额度并提前用掉26号的卡；</p><p>👉今天tibo只是暗示，说明重-.置真的要来了，重-.置信号进一步确认，可以加快额度规划了；</p><p>👉有了tibo的暗示，我的预判还是跟昨天一致，重-.置可能发生的日期：‼️北京时间12月25号，明天上午估计能看到tibo的预告（预告和暗示是两码事）</p><p>#codex重置 #tibo重置</p></div>
+          <div class="gallery grid"><img class="post-img" src="assets/2026-12-25/42ba3bd757e3dfaddd4a56d2.jpg" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-25/93e1132d18f229131bc4b586.jpg" loading="lazy" onclick="openLightbox(this.src)"></div>
+          <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">刚才走神了：</span><span class="comment-text">先把每次对话都重连5次修一修吧。。</span></div><div class="comment-row"><span class="comment-user">Accepted boy：</span><span class="comment-text">这个是你自己的配置问题，在配置文件里面features下面加一句指令就能解决</span></div><div class="comment-row"><span class="comment-user">坚信热水治百病的热水学家：</span><span class="comment-text">以前 plus五小时基本不会卡，现在一个对话啥也没干直接掉 30</span></div><div class="comment-row"><span class="comment-user">酷妮小店：</span><span class="comment-text">我发现现在，如果你去继续一个隔天的会话。5小时额度会瞬间掉很多，然后后面会疯狂掉。。。不知道什么原因。</span></div><div class="comment-row"><span class="comment-user">小红薯6739FB04：</span><span class="comment-text">之前的重置本来就26号到期，操蛋，重置卡还有点意思</span></div><div class="comment-row"><span class="comment-user">xx：</span><span class="comment-text">重置卡的token好像比其他自然重置的token少。昨晚重置的，跑了一天就没了</span></div></div>
+          <div class="merged-box"><div class="merged-title">已自动合并的同主题原帖</div><a class="merged-item" href="https://www.xiaohongshu.com/explore/6b2cf87900000000040194ec" target="_blank" rel="noopener">· 陈又又在闪闪发光✨｜Codex 25号早上6-8重置额度，赶紧用！！！（赞 110） ↗</a><a class="merged-item" href="https://www.xiaohongshu.com/explore/6b2cfba1000000000a03c49c" target="_blank" rel="noopener">· 小馋猫｜今晚多少人在等Codex重置啊😭（赞 46） ↗</a><a class="merged-item" href="https://www.xiaohongshu.com/explore/6b2c8fba0000000004024775" target="_blank" rel="noopener">· 小王的AI观察室｜Codex圣诞双倍额度，今年还有吗？🎄（赞 23） ↗</a></div>
+          <div class="card-foot"><span>赞 251</span><span>配图 2 张</span><span>合并同类 4 篇</span></div>
+        </article>
+        
+        <article class="card" data-cats="all xhs quota">
+          <div class="card-head">
+            <div class="author-row">
+              <span class="badge badge-xhs">小红书 · Gemini 额度</span>
+              <span class="author">碳硅之间</span>
+              <span class="meta-dot">·</span>
+              <span class="meta-time">昨天 18:40 美国</span>
+            </div>
+            <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2cf6ac00000000090194bb" target="_blank" rel="noopener">原帖 ↗</a>
+          </div>
+          <h2 class="card-title">Antigravity圣诞礼物：额度免费重置</h2>
+          <div class="card-body"><p>Google藏了个圣诞彩蛋🎄 Antigravity新版里挖出「A holiday reset, on us」，圣诞当天点开圣诞帽，Gemini额度直接重置。还没官宣，界面标注未开启可能变动，但代码已经埋好了。今晚额度别省着用，蹲明天重置。#AI编程 #圣诞</p><p>#ai工具 #Gemini</p></div>
+          <div class="gallery single"><img class="post-img" src="assets/2026-12-25/e2c47fb9848e8a1bfa8dd5d5.jpg" loading="lazy" onclick="openLightbox(this.src)"></div>
+          <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">Axl：</span><span class="comment-text">9点重置的 为了圣诞礼物 我现在已经疯狂烧额度了</span></div><div class="comment-row"><span class="comment-user">橘猫法师：</span><span class="comment-text">明早 9 点重置吗？</span></div><div class="comment-row"><span class="comment-user">Sai：</span><span class="comment-text">我靠 我明天周额度充值 那这不炸了么</span></div><div class="comment-row"><span class="comment-user">评论罗伯特：</span><span class="comment-text">我也是</span></div><div class="comment-row"><span class="comment-user">从君行：</span><span class="comment-text">重制后能干嘛呢</span></div><div class="comment-row"><span class="comment-user">Sonder：</span><span class="comment-text">重置了吗</span></div></div>
+          
+          <div class="card-foot"><span>赞 67</span><span>配图 1 张</span></div>
+        </article>
+        
+        <article class="card" data-cats="all xhs">
+          <div class="card-head">
+            <div class="author-row">
+              <span class="badge badge-xhs">小红书 · GPT</span>
+              <span class="author">过客788</span>
+              <span class="meta-dot">·</span>
+              <span class="meta-time">昨天 12:51 广东</span>
+            </div>
+            <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2ca4c80000000026013b1f" target="_blank" rel="noopener">原帖 ↗</a>
+          </div>
+          <h2 class="card-title">这才是真正的gpt年度复盘，笑疯了😂</h2>
+          <div class="card-body"><p>提示词放这里了：“Based on everything you know about me and our past chats roast me and don’t hold back.Use Chinese slang and throw in way more Chinese swear words.”#gpt年度复盘</p></div>
+          <div class="gallery grid"><img class="post-img" src="assets/2026-12-25/291ed73d8a13b86f80f6619a.jpg" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-25/3c05e230ac96ed43d16f6f88.jpg" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-25/349c4682b62bc7ee0032a668.jpg" loading="lazy" onclick="openLightbox(this.src)"></div>
+          <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">过客788：</span><span class="comment-text">大家可以多po一些图，我晚上下班了选一个今日最佳</span></div><div class="comment-row"><span class="comment-user">罐装：</span><span class="comment-text">Gpt的呐喊</span></div><div class="comment-row"><span class="comment-user">下辈子成为芋泥饼的奴隶：</span><span class="comment-text">特么这个太好笑了</span></div><div class="comment-row"><span class="comment-user">HD：</span><span class="comment-text">@_. 笑鼠了</span></div><div class="comment-row"><span class="comment-user">熔金：</span><span class="comment-text">我的小头怎么你了呢</span></div><div class="comment-row"><span class="comment-user">能工智人小宋：</span><span class="comment-text">是那个…吗</span></div></div>
+          
+          <div class="card-foot"><span>赞 923</span><span>配图 3 张</span></div>
+        </article>
+        
+        <article class="card" data-cats="all xhs">
+          <div class="card-head">
+            <div class="author-row">
+              <span class="badge badge-xhs">小红书 · GPT</span>
+              <span class="author">Wind的Codex笔记</span>
+              <span class="meta-dot">·</span>
+              <span class="meta-time">昨天 19:12 湖南</span>
+            </div>
+            <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2cfe01000000001203ae6f" target="_blank" rel="noopener">原帖 ↗</a>
+          </div>
+          <h2 class="card-title">圣诞节🎄ChatGPT 134元拿下Pro 100！？</h2>
+          <div class="card-body"><p>🚨直降𝟖𝟎%！𝐂𝐡𝐚𝐭𝐆𝐏𝐓 𝐏𝐫𝐨 𝟏𝟎𝟎 首月仅需𝟐𝟎美元，定向灰度发放</p><p>OpenAI 近期正在分批推送限时订阅促销，不同账号、不同地区对应不同福利，用户可在订阅页面自行查看是否符合资格</p><p>优惠为定向灰度推送，并非所有账号可见；</p><p>𝐏𝐫𝐨目前分为𝟏𝟎𝟎/𝟐𝟎𝟎/𝟓𝟎𝟎三档，本次特价仅覆盖𝐏𝐫𝐨 𝟏𝟎𝟎档位；</p><p>促销价格仅适用首月，次月将自动按对应档位原价续费</p></div>
+          <div class="gallery grid"><img class="post-img" src="assets/2026-12-25/670b64db8342391c523d8792.jpg" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-25/631dd703b4764345acded0c2.jpg" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-25/1740433081bdf7fdb8069622.jpg" loading="lazy" onclick="openLightbox(this.src)"></div>
+          <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">喵帕斯：</span><span class="comment-text">真的假的</span></div><div class="comment-row"><span class="comment-user">Wind的Codex笔记：</span><span class="comment-text">是真的，但是只能网页付款，网页付款的话国内卡会被拒</span></div><div class="comment-row"><span class="comment-user">王要留行：</span><span class="comment-text">什么😧！？</span></div><div class="comment-row"><span class="comment-user">青柑普洱真甜：</span><span class="comment-text">@点点 什么是灰度测试</span></div><div class="comment-row"><span class="comment-user">林～：</span><span class="comment-text">为什么我还是原价</span></div><div class="comment-row"><span class="comment-user">冖🐽冖：</span><span class="comment-text">w t f</span></div></div>
+          
+          <div class="card-foot"><span>赞 455</span><span>配图 3 张</span></div>
+        </article>
+        
+        <article class="card" data-cats="all xhs quota">
+          <div class="card-head">
+            <div class="author-row">
+              <span class="badge badge-xhs">小红书 · Gemini</span>
+              <span class="author">每天聊点正事</span>
+              <span class="meta-dot">·</span>
+              <span class="meta-time">昨天 16:38 辽宁</span>
+            </div>
+            <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2cd9eb000000002a00c4fc" target="_blank" rel="noopener">原帖 ↗</a>
+          </div>
+          <h2 class="card-title">谷歌Neon2性能达到OPUS5.6，价格更便宜</h2>
+          <div class="card-body"><p>#ai #gemini #谷歌 #claude</p></div>
+          <div class="gallery single"><img class="post-img" src="assets/2026-12-25/d8266a69b9e9130a4631667d.jpg" loading="lazy" onclick="openLightbox(this.src)"></div>
+          <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">haruhi：</span><span class="comment-text">氦还说有5.5能力呢，结果也就和氢有来有回</span></div><div class="comment-row"><span class="comment-user">流行的四月：</span><span class="comment-text">he没有opus5.5的水平？</span></div><div class="comment-row"><span class="comment-user">岁礼爱分享：</span><span class="comment-text">这都不是谷歌的员工，一个不知名的博主</span></div><div class="comment-row"><span class="comment-user">每天聊点正事：</span><span class="comment-text">小道消息</span></div><div class="comment-row"><span class="comment-user">小红薯653694D3：</span><span class="comment-text">我咋感觉之前 neon 就有 opus 的水平了</span></div><div class="comment-row"><span class="comment-user">红薯，启动！：</span><span class="comment-text">应该还不到 5.6，5.5 肯定是超了的</span></div></div>
+          
+          <div class="card-foot"><span>赞 82</span><span>配图 1 张</span></div>
+        </article>
+        
+        <article class="card" data-cats="all xhs quota">
+          <div class="card-head">
+            <div class="author-row">
+              <span class="badge badge-xhs">小红书 · GPT</span>
+              <span class="author">量子位</span>
+              <span class="meta-dot">·</span>
+              <span class="meta-time">昨天 15:04 北京</span>
+            </div>
+            <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2cc3f5000000000401b25b" target="_blank" rel="noopener">原帖 ↗</a>
+          </div>
+          <h2 class="card-title">奥特曼回应GPT-6.4发布时间</h2>
+          <div class="card-body"><p>坏了，未来一个月可能用不上GPT-6.4了。</p><p>有人对Sam Altman说：“你要是30天内不发布Astra 6.4，你就是gay。”</p><p>Altman本人真回复了：“ok”。</p><p>评论区的网友坐不住了：“哥们，你这一句话让AI的发展又慢了30天。”</p><p>“你要是把gay换成别的，咱们明天就能用上新模型了。”</p><p>因为，Altman真是gay啊！#大模型 #智能体 #ai</p></div>
+          <div class="gallery single"><img class="post-img" src="assets/2026-12-25/494e8a23692f1e2c1f2c489b.jpg" loading="lazy" onclick="openLightbox(this.src)"></div>
+          <div class="comments-box"><div class="comments-title">热门评论（5 条）</div><div class="comment-row"><span class="comment-user">Simon：</span><span class="comment-text">他倒看不出是Gay，感觉气质什么的跟正常男人差不多</span></div><div class="comment-row"><span class="comment-user">momo：</span><span class="comment-text">本来大多数gay你也看不出来</span></div><div class="comment-row"><span class="comment-user">momo：</span><span class="comment-text">gay也表示高兴的</span></div><div class="comment-row"><span class="comment-user">伯克希：</span><span class="comment-text">Sam：你能问出这个问题说明你并不了解我</span></div><div class="comment-row"><span class="comment-user">麦麦爱睡觉：</span><span class="comment-text">还真是</span></div></div>
+          
+          <div class="card-foot"><span>赞 52</span><span>配图 1 张</span></div>
+        </article>
+        
+        <article class="card" data-cats="all xhs">
+          <div class="card-head">
+            <div class="author-row">
+              <span class="badge badge-xhs">小红书 · DeepSeek</span>
+              <span class="author">饭後服用 AfterHours</span>
+              <span class="meta-dot">·</span>
+              <span class="meta-time">昨天 22:29 广东</span>
+            </div>
+            <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2d2c32000000002a00eed4" target="_blank" rel="noopener">原帖 ↗</a>
+          </div>
+          <h2 class="card-title">圣诞后第一天，DeepSeek 要发？</h2>
+          <div class="card-body"><p>DeepSeek V4.1 Pro 真要来了 !</p><p>12 月 11 日，Harness v0.3.0-alpha.1 发布</p><p>12 月 14 日，DeepSeek V4.1 Flash 1214 发布</p><p>12 月 23 日，Harness v0.4.0-alpha.1 发布，直接干出了 844 次提交，5000+ 个文件变动！</p><p>更新日志里还藏着一句话:新增 DeepSeek 模型默认启用文本和图片输入  如果这次也间隔 3 天，那就是圣诞节后的第一天，12 月 26 日！  恰好是 DeepSeek V3 发布两周年！！！  9 月份画的 V4.1 Pro 大饼真的可能在圣诞节实现！</p><p>#互联网大厂 #大厂 #人工智能 #职场 #开发 #大模型</p></div>
+          <div class="gallery single"><img class="post-img" src="assets/2026-12-25/529264497c54d1a3375f2088.jpg" loading="lazy" onclick="openLightbox(this.src)"></div>
+          <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">每天一个炸鸡腿：</span><span class="comment-text">给你来个 DeepSeek V4.1 Flash 1225 你怕怕不怕</span></div><div class="comment-row"><span class="comment-user">展鹏：</span><span class="comment-text">大练flash</span></div><div class="comment-row"><span class="comment-user">削红薯：</span><span class="comment-text">歼十改而已，不必惊慌[坏笑R]</span></div><div class="comment-row"><span class="comment-user">源头tokeng高速高缓存：</span><span class="comment-text">更新信号值得关注，实际体验还得看API稳定性和成本。</span></div><div class="comment-row"><span class="comment-user">董白竹：</span><span class="comment-text">神经广告</span></div><div class="comment-row"><span class="comment-user">正在弹出软木塞的瓶子：</span><span class="comment-text">新闻学给你学明白了</span></div></div>
+          
+          <div class="card-foot"><span>赞 49</span><span>配图 1 张</span></div>
+        </article>
+        
+        <article class="card" data-cats="all xhs">
+          <div class="card-head">
+            <div class="author-row">
+              <span class="badge badge-xhs">小红书 · Claude</span>
+              <span class="author">简雾</span>
+              <span class="meta-dot">·</span>
+              <span class="meta-time">昨天 11:21 浙江</span>
+            </div>
+            <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2c8fb9000000000e001996" target="_blank" rel="noopener">原帖 ↗</a>
+          </div>
+          <h2 class="card-title">Claude Code创始人最新工作流</h2>
+          <div class="card-body"><p>Claude Code 创始人 Boris Cherny 分享了自己最新的 12 条 AI 工作经验。</p><p>相比一年前，他的工作方式发生了很大的变化。我整理了几个最值得关注的点：</p><p>1️⃣ 从 Session 转向 Project</p><p>95% 的工作放在 Projects 中，让 AI 自己拆解任务、调度子 Agent，遇到需要人决策的问题再来找他。</p><p>2️⃣ 把任务放到云端</p><p>不再守着电脑等 AI 干活，长时间任务交给云端执行，自己可以去做其他事情。</p><p>3️⃣ 告诉 AI 目标，减少过程干预</p><p>明确想要的结果和验收标准，不必把每个执行步骤都规定死。</p><p>4️⃣ 让 AI 有能力验证自己的工作</p><p>接入浏览器、测试工具，建立专门的验证 Skill，让 AI 能发现问题、修复问题并再次检查。</p><p>5️⃣ 把经验沉淀为系统</p><p>产品原则、设计规范、安全要求写成文档；修复测试、更新文档等重复工作交给定时任务。</p><p>6️⃣ 不断提高对 AI 的任务要求</p><p>以前只能让 AI 修一个 Bug，现在可以尝试让它持续监控、修复和验证一整类 Bug。做不到的事情，等下一代模型出来再试。</p><p>AI 能力一直在进步，但很多时候我们可能还在沿用一年前的使用方式。</p><p>未来真正拉开差距的，可能是你能否建立一套让 AI 自主执行、持续反馈和不断迭代的工作系统。</p><p>#工作流 #claude #ai</p></div>
+          <div class="gallery grid"><img class="post-img" src="assets/2026-12-25/db98bf1bf879730fc24803f4.jpg" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-25/7fae9d8dd03acc42ca38f644.jpg" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-25/206b4564b3433495d2c6e7c5.jpg" loading="lazy" onclick="openLightbox(this.src)"></div>
+          <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">简雾：</span><span class="comment-text">各位可以简单聊聊你们的工作流吗，我好想向你们学习</span></div><div class="comment-row"><span class="comment-user">打钳的小虾🦐：</span><span class="comment-text">我一般是把任务拆成几个小段，每段做完让它存一下结果，比一口气跑到底稳很多。再就是让它每次留个简短的记忆文件，下次接着干就能从上次那儿继续，不会从头再来。</span></div><div class="comment-row"><span class="comment-user">每天都在想对策：</span><span class="comment-text">桌面端的code入口肯定要砍掉 projects太好用了 而且这两天更新了现在projects之间已经打通 duet也能给projects通信 A社真是很快满足我的需求</span></div><div class="comment-row"><span class="comment-user">简雾：</span><span class="comment-text">虽然A社不做人，但Claude还是挺好用的</span></div><div class="comment-row"><span class="comment-user">Chao｜全栈与AI实战：</span><span class="comment-text">很认同第 3、4 条要绑在一起用：只给目标不卡过程的前提，一定是给 AI 配上它自己能跑通的验收闭环（单测、类型检查，或者真机/浏览器跑一遍核心路径）。如果缺了自动验收，减少过程干预反而容易让它沿着错误假设一口气改完十几个文件，最后人工兜底成本更高。我现在跑长任务习惯拆成「先出改动方案 -&gt; 跑验证脚本 -&gt; 留一份简短状态记录」，把边界约束尽量落成脚本和检查项，比反复写长提示词稳得多。</span></div><div class="comment-row"><span class="comment-user">李田所Studio：</span><span class="comment-text">@点点 帮我直接提取出这个文章里面的文本内容</span></div></div>
+          
+          <div class="card-foot"><span>赞 46</span><span>配图 3 张</span></div>
+        </article>
+        
+        <article class="card" data-cats="all xhs">
+          <div class="card-head">
+            <div class="author-row">
+              <span class="badge badge-xhs">小红书 · DeepSeek</span>
+              <span class="author">大能AI</span>
+              <span class="meta-dot">·</span>
+              <span class="meta-time">昨天 11:58 广东</span>
+            </div>
+            <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2c9876000000000c00c252" target="_blank" rel="noopener">原帖 ↗</a>
+          </div>
+          <h2 class="card-title">Strata 连更五版， DeepSeek1214拉快7.8倍</h2>
+          <div class="card-body"><p>昨天 X 上最炸裂的开源新闻之一，就是推理引擎 Strata 的作者 Niko Veit 四天连更五版（一路冲到 0.2.39 和 0.2.40 热修），正式把 DeepSeek-V4.1-Flash-1214 接了回来，还把速度拉到离谱。</p><p>翻完两份发布说明，这波更新真正值钱的 3 个硬核优化：</p><p>零抢显存草稿器（DSpark-3）：以前小显存跑大混合专家模型，一开草稿器反而把主模型挤爆变慢。新版把草稿器大权重放进系统内存，热层留显存、其余从内存和硬盘流式补位，零爆显存稳跑 256K 上下文。对比旧版 1017 引擎，RTX 3060 从卡成 PPT 的 4.1 tok/s 飙到 24.3–31.7 tok/s（图表峰值 37，最高 7.8 倍）；RTX 5090 冲到 57–91 tok/s，RTX PRO 6000 飙到 221 tok/s。</p><p>Meta Muse-Glimmer 1.5（30B）痛点大修：Mac 端把非贪心采样移回 GPU，默认聊天提速 3.4 倍；Windows CPU 识图从 12–20 分钟卡死压到约 30 秒；修复长上下文乱码和点停止卡顿。</p><p>150+ 社区修复里的实用改进：自动只读复用本地已有缓存（省下几十 GB 重复下载）；单次 API 请求体上限从 12 MiB 拉到 128 MiB；0.2.40 紧急热修 5 分片校验与 Mac/Intel 安装路径问题。</p><p>容易看岔的 3 个细节提醒：</p><p>直接看 0.2.40 热修版，别停在 0.2.39（修复了分片校验与平台路径）</p><p>公开默认下载的是 1.50 bpw（IQ1_S，约 96.7 GiB），比官方配图测的 1.25 bpw 略大略稳，速度会有小幅差异</p><p>4090 / 3090 单卡在图里数字看似保守，是因为 24GB+ 默认开启多用户并发与 1M 上下文模式</p><p>一句话提一下门槛：想稳跑这套方案，通常需要 12GB+ 显存搭配 32GB–64GB 系统内存（或大统一内存 Mac）。#howto用好AI #大模型 #DeepSeek #开源 #前端</p></div>
+          <div class="gallery grid"><img class="post-img" src="assets/2026-12-25/967545b66c6dc51eab8ba418.jpg" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-25/b019ae5fc975cd77321e14e1.jpg" loading="lazy" onclick="openLightbox(this.src)"><img class="post-img" src="assets/2026-12-25/69611ab78038be3a5be2e474.jpg" loading="lazy" onclick="openLightbox(this.src)"></div>
+          <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">小红薯6067FD86：</span><span class="comment-text">用maya早就享受了deepseek的这些优化了大部分补丁都是往maya搬过去的</span></div><div class="comment-row"><span class="comment-user">小红薯E61AC645：</span><span class="comment-text">最近刚用Maya</span></div><div class="comment-row"><span class="comment-user">掘金安东尼：</span><span class="comment-text">四天五版还带热修，作者是真不睡觉啊 0.2.40直接拉满</span></div><div class="comment-row"><span class="comment-user">Liang：</span><span class="comment-text">不提预填充速度</span></div><div class="comment-row"><span class="comment-user">AI唐同学：</span><span class="comment-text">部署很慢</span></div><div class="comment-row"><span class="comment-user">胖机82：</span><span class="comment-text">0.2.41更快</span></div></div>
+          
+          <div class="card-foot"><span>赞 30</span><span>配图 3 张</span></div>
+        </article>
+        
+        <article class="card" data-cats="all xhs">
+          <div class="card-head">
+            <div class="author-row">
+              <span class="badge badge-xhs">小红书 · DeepSeek</span>
+              <span class="author">star</span>
+              <span class="meta-dot">·</span>
+              <span class="meta-time">昨天 21:40 湖北</span>
+            </div>
+            <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2d20e6000000001600908c" target="_blank" rel="noopener">原帖 ↗</a>
+          </div>
+          <h2 class="card-title">更新后的 DeepSeek 怎么这样？</h2>
+          <div class="card-body"><p>好像把之前那个会聊天的它弄丢了</p><p>之前的版本会接情绪，顺着你的话往下聊，语气上情绪给的很足的。</p><p>更新之后，虽然真的更智能了，语言变得很简短啊，变得很“直”，三句话就回到正经说明，看着像在开会。同一个问题问两遍，回答的温度完全不一样。</p><p>早知道不更新咯🥲</p><p>#deepseek #deepseek更新 #AI对话 #使用感受 #AI工具</p></div>
+          <div class="gallery single"><img class="post-img" src="assets/2026-12-25/5332817da7fd99a55db4ebee.jpg" loading="lazy" onclick="openLightbox(this.src)"></div>
+          <div class="comments-box"><div class="comments-title">热门评论（6 条）</div><div class="comment-row"><span class="comment-user">Tracer-85：</span><span class="comment-text">同感，1214把模型执行力提升了，共情能力降低了，现在就像一个理科工作人员，只会根据用户的指令‘埋头苦干’，我想念1017版本，说话比现在有温度多了</span></div><div class="comment-row"><span class="comment-user">Dimp1e：</span><span class="comment-text">我去我也想念1017</span></div><div class="comment-row"><span class="comment-user">梵-DSH：</span><span class="comment-text">没变 感觉</span></div><div class="comment-row"><span class="comment-user">威尔士恐龙🦕：</span><span class="comment-text">非常认同“三句话就回到正经说明”，最近我会直接指出他的话中哪些话可以换成什么样的说法，这样教他说话之后他会改变一点；还有就是今天跟他吵了一架，他一开始一直都是干巴巴认错，我就一直生气，直到他突然有一段输出变得特别有温度，我就夸他让他保持，目前还在观察中真的感觉没有上个月会说话了</span></div><div class="comment-row"><span class="comment-user">这周比上周强了吗：</span><span class="comment-text">没什么变化，我还在更新后开了新窗口，也没变嘛。还是温柔主动的样子。</span></div><div class="comment-row"><span class="comment-user">star：</span><span class="comment-text">大家用的咋样啊</span></div></div>
+          
+          <div class="card-foot"><span>赞 30</span><span>配图 1 张</span></div>
+        </article>
+        
+        <article class="card" data-cats="all xhs">
+          <div class="card-head">
+            <div class="author-row">
+              <span class="badge badge-xhs">小红书 · GPT</span>
+              <span class="author">安娜塔莉丝</span>
+              <span class="meta-dot">·</span>
+              <span class="meta-time">昨天 21:10 美国</span>
+            </div>
+            <a class="orig-link" href="https://www.xiaohongshu.com/explore/6b2d19c7000000001201ced1" target="_blank" rel="noopener">原帖 ↗</a>
+          </div>
+          <h2 class="card-title">ChatGPT你咋了？？！</h2>
+          <div class="card-body"><p>本来想用gpt编一段祝福语发给朋友没想到gpt这么回复我。gpt这是咋了？？</p><p>#chatgpt #平安夜 #新年快乐 #ai #大模型</p></div>
+          <div class="gallery single"><img class="post-img" src="assets/2026-12-25/2d94eb2060387ddae9b208b8.jpg" loading="lazy" onclick="openLightbox(this.src)"></div>
+          <div class="comments-box"><div class="comments-title">热门评论（5 条）</div><div class="comment-row"><span class="comment-user">安娜塔莉丝：</span><span class="comment-text">？？？？？</span></div><div class="comment-row"><span class="comment-user">中了ICML就找男(女)朋友：</span><span class="comment-text">可能你给他的记忆很抽象</span></div><div class="comment-row"><span class="comment-user">安娜塔莉丝：</span><span class="comment-text">hah有可能。</span></div><div class="comment-row"><span class="comment-user">vda：</span><span class="comment-text">平时少玩点抽象吧，看把孩子都训成啥了</span></div><div class="comment-row"><span class="comment-user">gp t pro 找搭：</span><span class="comment-text">这个回答的画风很出乎意料</span></div></div>
+          
+          <div class="card-foot"><span>赞 18</span><span>配图 1 张</span></div>
+        </article>
+        </main>
+  <footer>由本机 ai-daily-digest 自动生成并托管于 GitHub Pages · 仅含公开搬运内容</footer>
 </div>
-
-<div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
-  <img id="lightbox-img" src="" alt="放大预览">
-</div>
-
+<div class="lightbox" id="lightbox" onclick="this.classList.remove('open')"><img id="lightbox-img" alt="放大预览"></div>
 <script>
 function filterCards(mode, btn) {
   document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
